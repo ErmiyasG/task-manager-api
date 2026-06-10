@@ -40,7 +40,7 @@ mvn -version
 ## Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/task-manager-api.git
+git clone git@github.com:ErmiyasG/task-manager-api.git
 ```
 
 ```bash
